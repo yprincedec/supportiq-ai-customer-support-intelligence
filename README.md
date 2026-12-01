@@ -9,7 +9,7 @@ An experimental end-to-end customer support intelligence platform combining oper
 | Standalone FastAPI backend and Streamlit frontend | Implemented and locally tested in Colab |
 | Private application bundle | Created; 65 files, 40.31 MB |
 | Public source release | Pending |
-| Power BI historical analytics | Planned |
+| Power BI historical analytics | Five pages built; final validation pending |
 | Clean installation, Windows and public deployment | Not verified |
 
 ## Business objectives
@@ -128,9 +128,21 @@ The 36 end-to-end checks cover a controlled single-ticket workflow, not producti
 
 All five pages passed the post-styling Streamlit AppTest rendering check with zero reported errors or exceptions. Local HTTP requests to FastAPI returned 200 during this check. This is not exhaustive interaction or production testing.
 
-### Planned Power BI reporting
+### Power BI historical analytics — dashboard milestone
 
-Historical ticket analytics will be separate from the small application demo database. Planned pages: executive overview, support operations, customer intelligence, escalation analysis and AI model evaluation. SLA and satisfaction measures depend on verified source fields and definitions.
+Five report pages have been built in Power BI Desktop, with 30 KPI cards, 24 charts and 25 insight cards. Historical ticket analytics is separate from the application demo database.
+
+| Report page | Highlights |
+|---|---|
+| Executive Overview | 1.50M tickets, 89.82% completion, 96,402 active backlog |
+| Support Operations & SLA Performance | 2.98h average first response, 12.84h average cleaned resolution, 1.84h median resolution, 90.66% reported SLA compliance |
+| Customer Intelligence & Satisfaction | 3.64/5 average rating, 58.72% positive ratings, 89.74% rating coverage |
+| Escalation & Root Cause Analysis | 410,785 escalated tickets; 30.49% among tickets with known escalation status |
+| AI & ML Intelligence | 32/33 fresh-query classifications correct; 28/33 suggested routes; 10/10 retrieval parity and scripted safety audit checks |
+
+The operational model uses a ticket fact table and six dimensions (date, product, category, channel, region and priority). Reported SLA indicators are retained rather than treated as independently verified compliance. Cleaned duration measures exclude flagged records. AI evaluation tables are separate from historical operations; the small authored test sets do not establish production reliability.
+
+**Checkpoint: December 1, 2026.** All five pages are visually built. Final DAX/filter testing, layout polishing, navigation, and publication of sanitized dashboard assets remain pending.
 
 ### Running the prototype
 
@@ -148,13 +160,13 @@ The standalone modules were tested with independent local FastAPI and Streamlit 
 | Storage | SQLite |
 | Frontend | Streamlit, Plotly |
 | Development | Google Colab, GitHub |
-| Historical BI (planned) | Power BI Desktop |
+| Historical BI | Power BI Desktop |
 
 ## Reproduction and security
 
 The notebook is the development source. Install dependencies in Colab, obtain datasets from their publishers, and configure GEMINI_API_KEY through Colab Secrets. Run the audit, training, retrieval, backend and evaluation stages in order. Embedding generation can take substantial CPU time. Exported models require compatible library versions and the semantic embedding model.
 
-Do not publish API keys, raw customer records or unreviewed notebook outputs. Do not load untrusted joblib files. Authentication, reviewer identity, privacy controls, independent evaluation and production deployment are not implemented. Existing demo analytics mixes legacy and semantic predictions; historical analytics is separate and pending.
+Do not publish API keys, raw customer records or unreviewed notebook outputs. Do not load untrusted joblib files. Authentication, reviewer identity, privacy controls, independent evaluation and production deployment are not implemented. Existing demo analytics mixes legacy and semantic predictions; historical analytics is separate and built, with final validation pending.
 
 ## Roadmap
 
@@ -166,7 +178,8 @@ Do not publish API keys, raw customer records or unreviewed notebook outputs. Do
 - [x] Model export and same-runtime reload tests
 - [ ] Sanitized notebook and reproducible standalone modules
 - [x] Streamlit frontend and five-page rendering regression test
-- [ ] Power BI historical analytics dashboard
+- [x] Build five Power BI historical analytics pages
+- [ ] Final dashboard validation, navigation and sanitized asset publication
 - [ ] Independent evaluation and deployment hardening
 
 ## AI-assisted development

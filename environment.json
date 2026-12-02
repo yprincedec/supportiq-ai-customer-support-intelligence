@@ -1,0 +1,12 @@
+{
+    "python_version": "3.13.18",
+    "operating_system": "Linux",
+    "architecture": "x86_64",
+    "sqlite_version": "3.45.1",
+    "torch_version": "2.14.1+cpu",
+    "runtime": "Google Colab",
+    "backend": "FastAPI",
+    "frontend": "Streamlit",
+    "windows_installation_verified": false,
+    "fresh_environment_installation_verified": false
+}

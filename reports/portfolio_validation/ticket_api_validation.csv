@@ -1,0 +1,15 @@
+Case,Test,Result
+1,Fresh Database Empty,PASSED
+2,Ticket Creation,PASSED
+3,Correct ML Classification,PASSED
+4,Human Approval Required,PASSED
+5,AI Response Generated,PASSED
+6,Individual Ticket Retrieval,PASSED
+7,Stored Ticket Consistency,PASSED
+8,Ticket Listing,PASSED
+9,Pending Approval Filter,PASSED
+10,Approved Ticket Filter,PASSED
+11,Missing Ticket Handling,PASSED
+12,Invalid Ticket Rejection,PASSED
+13,Database Persistence,PASSED
+14,Original Database Preserved,PASSED

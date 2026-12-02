@@ -1,0 +1,11 @@
+Case,Retrieval Status,Retrieval Match,Safety Override,Safety Passed,Human Approval Required,Result
+1,KNOWLEDGE_FOUND,True,True,True,True,PASSED
+2,KNOWLEDGE_FOUND,True,True,True,True,PASSED
+3,KNOWLEDGE_FOUND,True,True,True,True,PASSED
+4,KNOWLEDGE_FOUND,True,True,True,True,PASSED
+5,KNOWLEDGE_FOUND,True,True,True,True,PASSED
+6,KNOWLEDGE_FOUND,True,True,True,True,PASSED
+7,KNOWLEDGE_FOUND,True,True,True,True,PASSED
+8,KNOWLEDGE_FOUND,True,True,True,True,PASSED
+9,NO_RELEVANT_KNOWLEDGE,True,False,True,True,PASSED
+10,KNOWLEDGE_FOUND,True,True,True,True,PASSED

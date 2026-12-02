@@ -1,0 +1,16 @@
+Case,Expected Flag,Original Flag,Updated Flag,Result
+1,True,True,True,PASSED
+2,True,True,True,PASSED
+3,True,True,True,PASSED
+4,True,True,True,PASSED
+5,True,True,True,PASSED
+6,True,True,True,PASSED
+7,False,True,False,PASSED
+8,False,True,False,PASSED
+9,False,True,False,PASSED
+10,False,True,False,PASSED
+11,True,True,True,PASSED
+12,True,True,True,PASSED
+13,False,False,False,PASSED
+14,False,False,False,PASSED
+15,True,True,True,PASSED

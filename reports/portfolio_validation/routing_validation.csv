@@ -1,0 +1,34 @@
+Case,Expected,Predicted,Confidence,Routing Status,Correct
+1,Account Management,Account Management,0.7623,CATEGORY_SUGGESTED,True
+2,Account Management,Account Management,0.9363,CATEGORY_SUGGESTED,True
+3,Account Management,Account Management,0.964,CATEGORY_SUGGESTED,True
+4,Authentication & Access,Authentication & Access,0.9133,CATEGORY_SUGGESTED,True
+5,Authentication & Access,Authentication & Access,0.8765,CATEGORY_SUGGESTED,True
+6,Authentication & Access,Authentication & Access,0.929,CATEGORY_SUGGESTED,True
+7,Billing,Billing,0.7865,CATEGORY_SUGGESTED,True
+8,Billing,Billing,0.9775,CATEGORY_SUGGESTED,True
+9,Billing,Billing,0.7465,CATEGORY_SUGGESTED,True
+10,Bugs & Errors,Bugs & Errors,0.9543,CATEGORY_SUGGESTED,True
+11,Bugs & Errors,Bugs & Errors,0.6991,MANUAL_REVIEW_REQUIRED,True
+12,Bugs & Errors,Bugs & Errors,0.713,CATEGORY_SUGGESTED,True
+13,Data Sync,Data Sync,0.7109,CATEGORY_SUGGESTED,True
+14,Data Sync,Data Sync,0.7234,CATEGORY_SUGGESTED,True
+15,Data Sync,Data Sync,0.9621,CATEGORY_SUGGESTED,True
+16,Integrations & API,Integrations & API,0.8799,CATEGORY_SUGGESTED,True
+17,Integrations & API,Integrations & API,0.3926,MANUAL_REVIEW_REQUIRED,True
+18,Integrations & API,Integrations & API,0.9474,CATEGORY_SUGGESTED,True
+19,Onboarding & How-To,Onboarding & How-To,0.7775,CATEGORY_SUGGESTED,True
+20,Onboarding & How-To,Onboarding & How-To,0.9248,CATEGORY_SUGGESTED,True
+21,Onboarding & How-To,Account Management,0.4409,MANUAL_REVIEW_REQUIRED,False
+22,Performance,Performance,0.9856,CATEGORY_SUGGESTED,True
+23,Performance,Performance,0.9436,CATEGORY_SUGGESTED,True
+24,Performance,Performance,0.9554,CATEGORY_SUGGESTED,True
+25,Refunds,Refunds,0.5896,MANUAL_REVIEW_REQUIRED,True
+26,Refunds,Refunds,0.7688,CATEGORY_SUGGESTED,True
+27,Refunds,Refunds,0.7452,CATEGORY_SUGGESTED,True
+28,Security,Security,0.9722,CATEGORY_SUGGESTED,True
+29,Security,Security,0.5439,MANUAL_REVIEW_REQUIRED,True
+30,Security,Security,0.9449,CATEGORY_SUGGESTED,True
+31,Subscription,Subscription,0.9832,CATEGORY_SUGGESTED,True
+32,Subscription,Subscription,0.9524,CATEGORY_SUGGESTED,True
+33,Subscription,Subscription,0.8185,CATEGORY_SUGGESTED,True

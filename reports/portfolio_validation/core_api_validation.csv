@@ -1,0 +1,10 @@
+Case,Test,Endpoint,Expected Status,Actual Status,Result
+1,Application Information,/,200,200,PASSED
+2,Database Health,/health,200,200,PASSED
+3,ML Classification,/classify,200,200,PASSED
+4,Refund Support,/support,200,200,PASSED
+5,Refund Status Safety,/support,200,200,PASSED
+6,Unknown Query Handling,/support,200,200,PASSED
+7,Invalid Support Query,/support,422,422,PASSED
+8,Invalid Classification,/classify,422,422,PASSED
+9,Whitespace Query,/support,422,422,PASSED

@@ -1,0 +1,6 @@
+Case,Page,Runtime Exceptions,Errors,KPI Cards,Charts,Data Tables,Status
+1,Overview Dashboard,0,0,6,4,1,PASSED
+2,Create Support Ticket,0,0,0,0,0,PASSED
+3,Ticket Management,0,0,1,0,1,PASSED
+4,Human Review Centre,0,0,2,0,1,PASSED
+5,Model Performance,0,0,9,2,1,PASSED

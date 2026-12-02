@@ -1,0 +1,15 @@
+Case,Metric,Expected,Actual,Result
+1,total_tickets,1,1,PASSED
+2,pending_tickets,0,0,PASSED
+3,reviewed_tickets,1,1,PASSED
+4,approved_tickets,1,1,PASSED
+5,edited_and_approved_tickets,0,0,PASSED
+6,rejected_tickets,0,0,PASSED
+7,approval_rate,100.0,100.0,PASSED
+8,review_completion_rate,100.0,100.0,PASSED
+9,human_reviewed_categories,1,1,PASSED
+10,corrected_categories,0,0,PASSED
+11,average_model_confidence,89.41,89.41,PASSED
+12,safety_flag_rate,0.0,0.0,PASSED
+13,category_distribution,{'Refunds': 1},{'Refunds': 1},PASSED
+14,classification_status_distribution,{'HUMAN_REVIEWED': 1},{'HUMAN_REVIEWED': 1},PASSED

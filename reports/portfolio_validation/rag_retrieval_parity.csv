@@ -1,0 +1,11 @@
+Case,Records Match,Scores Match,Retrieval Status,Status Match,Context Match,Result
+1,True,True,KNOWLEDGE_FOUND,True,True,PASSED
+2,True,True,KNOWLEDGE_FOUND,True,True,PASSED
+3,True,True,KNOWLEDGE_FOUND,True,True,PASSED
+4,True,True,KNOWLEDGE_FOUND,True,True,PASSED
+5,True,True,KNOWLEDGE_FOUND,True,True,PASSED
+6,True,True,KNOWLEDGE_FOUND,True,True,PASSED
+7,True,True,KNOWLEDGE_FOUND,True,True,PASSED
+8,True,True,KNOWLEDGE_FOUND,True,True,PASSED
+9,True,True,NO_RELEVANT_KNOWLEDGE,True,True,PASSED
+10,True,True,KNOWLEDGE_FOUND,True,True,PASSED

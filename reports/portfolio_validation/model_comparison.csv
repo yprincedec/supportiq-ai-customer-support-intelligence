@@ -1,0 +1,3 @@
+Case,Model,Correct Predictions,Accuracy (%)
+1,TF-IDF + SGD Classifier,7,58.33
+2,Sentence Transformer + Logistic Regression,12,100.0

@@ -8,7 +8,7 @@ An experimental end-to-end customer support intelligence platform combining oper
 |---|---|
 | Standalone FastAPI backend and Streamlit frontend | Implemented and locally tested in Colab |
 | Private application bundle | Created; 65 files, 40.31 MB |
-| Public source release | Pending |
+| Public source release | Application modules and installation guide published |
 | Power BI historical analytics | Five pages built; core KPI and filter regression checks passed |
 | Clean installation, Windows and public deployment | Not verified |
 
@@ -142,7 +142,7 @@ Five report pages have been built in Power BI Desktop, with 56 DAX measures, 30 
 
 The operational model uses a ticket fact table and six dimensions (date, product, category, channel, region and priority). Reported SLA indicators are retained rather than treated as independently verified compliance. Cleaned duration measures exclude flagged records. AI evaluation tables are separate from historical operations; the small authored test sets do not establish production reliability.
 
-**Checkpoint: December 2, 2026.** Core operational and AI KPI reconciliation passed, including six operational filter regression checks and six AI filter regression checks after correcting saved measures. Final integrity query returned 56 measures and all 13 tested KPI values matched references. Native report tabs are used. Screenshot publication remains pending; exhaustive filter and insight testing has not been performed.
+**Checkpoint: December 2, 2026.** Core operational and AI KPI reconciliation passed, including six operational filter regression checks and six AI filter regression checks after correcting saved measures. Final integrity query returned 56 measures and all 13 tested KPI values matched references. Native report tabs are used. Dashboard screenshots and theme are published; exhaustive filter and insight testing has not been performed.
 
 ### Business findings and recommended investigations
 
@@ -153,7 +153,19 @@ The operational model uses a ticket fact table and six dimensions (date, product
 - 12,765 records have data-quality violations, 19,810 have SLA formula mismatches, and 1,703 have SLA indicator conflicts. These are distinct, potentially overlapping checks.
 - Positive CSAT is the share of rated tickets with scores 4 or 5; 153,944 tickets are unrated. Segment differences are small and do not establish causal effects.
 
+### Published dashboard previews
+
+[All five dashboard screenshots and theme](dashboards/README.md)
+
+![Executive Overview](dashboards/screenshots/01-executive-overview.png)
+
+![AI and ML Intelligence](dashboards/screenshots/05-ai-ml-intelligence.png)
+
+[Validation evidence and sanitized CSV reports](reports/portfolio_validation/README.md)
+
 ### Running the prototype
+
+See the [installation guide](docs/INSTALLATION.md) for dependencies, artifact requirements and local launch instructions.
 
 The standalone modules were tested with independent local FastAPI and Streamlit processes in Colab. Default local ports are 8000 and 8501. Required artifacts remain private; cloning the public repository alone is insufficient. Fresh installation is unverified. Do not expose the unauthenticated prototype publicly.
 
@@ -173,7 +185,7 @@ The standalone modules were tested with independent local FastAPI and Streamlit 
 
 ## Reproduction and security
 
-The notebook is the development source. Install dependencies in Colab, obtain datasets from their publishers, and configure GEMINI_API_KEY through Colab Secrets. Run the audit, training, retrieval, backend and evaluation stages in order. Embedding generation can take substantial CPU time. Exported models require compatible library versions and the semantic embedding model.
+The development notebook is not yet published. The modular application source is available in `backend/` and `frontend/`. Install dependencies in Colab, obtain datasets from their publishers, and configure GEMINI_API_KEY through Colab Secrets. Run the audit, training, retrieval, backend and evaluation stages in order. Embedding generation can take substantial CPU time. Exported models require compatible library versions and the semantic embedding model.
 
 Do not publish API keys, raw customer records or unreviewed notebook outputs. Do not load untrusted joblib files. Authentication, reviewer identity, privacy controls, independent evaluation and production deployment are not implemented. Existing demo analytics mixes legacy and semantic predictions; historical analytics is separate and core KPI validation has passed.
 
@@ -185,11 +197,12 @@ Do not publish API keys, raw customer records or unreviewed notebook outputs. Do
 - [x] FastAPI and SQLite prototype
 - [x] Human response and category review
 - [x] Model export and same-runtime reload tests
-- [ ] Sanitized notebook and reproducible standalone modules
+- [x] Publish standalone application source modules
+- [ ] Publish sanitized development notebook; verify clean installation
 - [x] Streamlit frontend and five-page rendering regression test
 - [x] Build five Power BI historical analytics pages
 - [x] Core dashboard KPI reconciliation and filter regression checks
-- [ ] Publish sanitized dashboard assets
+- [x] Publish sanitized dashboard assets and validation evidence
 - [ ] Independent evaluation and deployment hardening
 
 ## AI-assisted development

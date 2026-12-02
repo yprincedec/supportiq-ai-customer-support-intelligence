@@ -1,0 +1,22 @@
+{
+    "project": "SupportIQ",
+    "primary_classifier": "Sentence Transformer + Logistic Regression",
+    "baseline_classifier": "TF-IDF + SGDClassifier",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "classification_threshold": 0.7,
+    "categories": [
+        "Account Management",
+        "Authentication & Access",
+        "Billing",
+        "Bugs & Errors",
+        "Data Sync",
+        "Integrations & API",
+        "Onboarding & How-To",
+        "Performance",
+        "Refunds",
+        "Security",
+        "Subscription"
+    ],
+    "human_review_required": true
+}

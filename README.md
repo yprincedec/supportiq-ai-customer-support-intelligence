@@ -198,12 +198,17 @@ Do not publish API keys, raw customer records or unreviewed notebook outputs. Do
 - [x] Human response and category review
 - [x] Model export and same-runtime reload tests
 - [x] Publish standalone application source modules
-- [ ] Publish sanitized development notebook; verify clean installation
+- [ ] Publish sanitized development notebook
 - [x] Streamlit frontend and five-page rendering regression test
 - [x] Build five Power BI historical analytics pages
 - [x] Core dashboard KPI reconciliation and filter regression checks
 - [x] Publish sanitized dashboard assets and validation evidence
-- [ ] Independent evaluation and deployment hardening
+### Future enhancements
+
+- Verify clean-environment installation and Windows compatibility.
+- Evaluate against independently sourced, representative customer queries.
+- Add authentication, access controls, privacy safeguards and deployment hardening.
+- Review redistribution permissions for dataset-derived artifacts before public release.
 
 ## AI-assisted development
 

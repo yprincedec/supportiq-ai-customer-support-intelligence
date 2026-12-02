@@ -185,7 +185,7 @@ The standalone modules were tested with independent local FastAPI and Streamlit 
 
 ## Reproduction and security
 
-The development notebook is not yet published. The modular application source is available in `backend/` and `frontend/`. Install dependencies in Colab, obtain datasets from their publishers, and configure GEMINI_API_KEY through Colab Secrets. Run the audit, training, retrieval, backend and evaluation stages in order. Embedding generation can take substantial CPU time. Exported models require compatible library versions and the semantic embedding model.
+The [sanitized development notebook](SupportIQ_Development_Sanitized.ipynb) is published as a historical development record through Phase 7, with saved outputs removed. It is not a standalone installer. The modular application source is available in `backend/` and `frontend/`. Install dependencies in Colab, obtain datasets from their publishers, and configure GEMINI_API_KEY through Colab Secrets. Run the audit, training, retrieval, backend and evaluation stages in order. Embedding generation can take substantial CPU time. Exported models require compatible library versions and the semantic embedding model.
 
 Do not publish API keys, raw customer records or unreviewed notebook outputs. Do not load untrusted joblib files. Authentication, reviewer identity, privacy controls, independent evaluation and production deployment are not implemented. Existing demo analytics mixes legacy and semantic predictions; historical analytics is separate and core KPI validation has passed.
 
@@ -198,7 +198,7 @@ Do not publish API keys, raw customer records or unreviewed notebook outputs. Do
 - [x] Human response and category review
 - [x] Model export and same-runtime reload tests
 - [x] Publish standalone application source modules
-- [ ] Publish sanitized development notebook
+- [x] Publish sanitized development notebook
 - [x] Streamlit frontend and five-page rendering regression test
 - [x] Build five Power BI historical analytics pages
 - [x] Core dashboard KPI reconciliation and filter regression checks
